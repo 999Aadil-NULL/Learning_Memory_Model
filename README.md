@@ -229,10 +229,8 @@ python main.py
 
 ---
 
-## 👤 Author
-
-**Satyagari Sai Sree Pranav**
 
 ---
 
 > *“Learning is not remembering once — it is remembering over time.”*
+
